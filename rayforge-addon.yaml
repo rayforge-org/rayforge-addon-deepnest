@@ -13,7 +13,7 @@ long_description: |
   **Ctrl+Alt+N**.
 screenshots:
   - media/screenshot.webp
-url: "https://github.com/barebaric/rayforge-addon-deepnest"
+url: "https://github.com/rayforge-org/rayforge-addon-deepnest"
 api_version: 27
 author:
   name: "Samuel Abels"
